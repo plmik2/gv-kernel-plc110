@@ -22,8 +22,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             bison flex binutils dwarves lld pahole zip perl make gcc \
-            python3 python-is-python3 bc libssl-dev libelf-dev cpio xz-utils tar unzip
-          sudo apt-get install -y clang-18 lld-18 llvm-18
+            python3 python-is-python3 bc libssl-dev libelf-dev cpio xz-utils tar unzip wget
+          # Ubuntu 22.04 自带源没有 clang-18，用 llvm.sh 装（cctv18 的做法）
+          wget -q https://apt.llvm.org/llvm.sh && chmod +x llvm.sh
+          sudo ./llvm.sh 18 all
           clang-18 --version | head -1
 
       - name: 克隆 cctv18 的 6.6.89 分支（能开机那个包的源码）
