@@ -1,0 +1,67 @@
+name: Inspect vendor tree layout
+
+on:
+  workflow_dispatch:
+
+jobs:
+  inspect:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+
+    steps:
+      - name: 清理
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+
+      - name: 拉 manifest
+        run: |
+          mkdir -p $HOME/kbuild && cd $HOME/kbuild
+          curl -fsSL "https://raw.githubusercontent.com/Xiaomichael/kernel_manifest/oneplus/mt6991/oneplus_ace5_ultra_b.xml" -o manifest.xml
+          grep -c "<project" manifest.xml
+
+      - name: 同步全部仓库
+        run: |
+          cd $HOME/kbuild
+          rm -f sync.py.b64
+          echo "aW1wb3J0IG9zLCBzeXMsIHRpbWUsIHRhcmZpbGUsIGlvLCB1cmxsaWIucmVxdWVzdCwgc2h1dGlsCmltcG9ydCB4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKZnJvbSBjb25jdXJyZW50LmZ1dHVyZXMgaW1wb3J0IFRocmVhZFBvb2xF" >> sync.py.b64
+          echo "eGVjdXRvcgoKcm9vdCA9IEVULnBhcnNlKCdtYW5pZmVzdC54bWwnKS5nZXRyb290KCkKdG9wID0gb3MuZ2V0Y3dkKCkKcmVtb3RlcyA9IHtyLmdldCgnbmFtZScpOiByLmdldCgnZmV0Y2gnKS5yc3RyaXAoJy8nKSBmb3IgciBpbiByb290" >> sync.py.b64
+          echo "LmZpbmRhbGwoJ3JlbW90ZScpfQpkZWZhdWx0ID0gcm9vdC5maW5kKCdkZWZhdWx0JykKZGVmX3JlbW90ZSA9IGRlZmF1bHQuZ2V0KCdyZW1vdGUnKSBpZiBkZWZhdWx0IGlzIG5vdCBOb25lIGVsc2UgTm9uZQpkZWZfcmV2ICAgID0gZGVm" >> sync.py.b64
+          echo "YXVsdC5nZXQoJ3JldmlzaW9uJykgaWYgZGVmYXVsdCBpcyBub3QgTm9uZSBlbHNlIE5vbmUKCnRhc2tzLCBsaW5rcyA9IFtdLCBbXQpmb3IgcCBpbiByb290LmZpbmRhbGwoJ3Byb2plY3QnKToKICAgIG5hbWUgPSBwLmdldCgnbmFtZScp" >> sync.py.b64
+          echo "OyBwYXRoID0gcC5nZXQoJ3BhdGgnLCBuYW1lKQogICAgcm5hbWUgPSBwLmdldCgncmVtb3RlJywgZGVmX3JlbW90ZSk7IHJldiA9IHAuZ2V0KCdyZXZpc2lvbicsIGRlZl9yZXYpCiAgICBiYXNlID0gcmVtb3Rlcy5nZXQocm5hbWUpCiAg" >> sync.py.b64
+          echo "ICBpZiBub3QgYmFzZTogY29udGludWUKICAgIGlmICdnaXRodWIuY29tJyBpbiBiYXNlOgogICAgICAgIHVybCA9IGYne2Jhc2V9L3tuYW1lfS9hcmNoaXZlL3tyZXZ9LnRhci5neicKICAgIGVsaWYgJ2dvb2dsZXNvdXJjZS5jb20nIGlu" >> sync.py.b64
+          echo "IGJhc2U6CiAgICAgICAgdXJsID0gZid7YmFzZX0ve25hbWV9LythcmNoaXZlL3tyZXZ9LnRhci5neicKICAgIGVsaWYgJ2dpdC5jb2RlbGluYXJvLm9yZycgaW4gYmFzZToKICAgICAgICB1cmwgPSBmJ3tiYXNlfS97bmFtZX0vLS9hcmNo" >> sync.py.b64
+          echo "aXZlL3tyZXZ9LnRhci5neicKICAgIGVsc2U6CiAgICAgICAgY29udGludWUKICAgIHRhc2tzLmFwcGVuZCgobmFtZSwgcGF0aCwgdXJsKSkKICAgIGZvciBjIGluIHA6CiAgICAgICAgaWYgYy50YWcgaW4gKCdsaW5rZmlsZScsICdjb3B5" >> sync.py.b64
+          echo "ZmlsZScpOgogICAgICAgICAgICBsaW5rcy5hcHBlbmQoKHBhdGgsIGMudGFnLCBjLmdldCgnc3JjJyksIGMuZ2V0KCdkZXN0JykpKQoKcHJpbnQoZiflhbEge2xlbih0YXNrcyl9IOS4qumhueebru+8jHtsZW4obGlua3MpfSDkuKogbGlu" >> sync.py.b64
+          echo "ay9jb3B5JykKCmRlZiBzeW5jX29uZSh0KToKICAgIG5hbWUsIHBhdGgsIHVybCA9IHQKICAgIGRlc3QgPSBvcy5wYXRoLmpvaW4odG9wLCBwYXRoKQogICAgZm9yIGF0dGVtcHQgaW4gcmFuZ2UoMyk6CiAgICAgICAgdHJ5OgogICAgICAg" >> sync.py.b64
+          echo "ICAgICBpZiBvcy5wYXRoLmlzZGlyKGRlc3QpIGFuZCBvcy5saXN0ZGlyKGRlc3QpOgogICAgICAgICAgICAgICAgcmV0dXJuIChuYW1lLCBUcnVlLCAnZXhpc3RzJykKICAgICAgICAgICAgb3MubWFrZWRpcnMoZGVzdCwgZXhpc3Rfb2s9" >> sync.py.b64
+          echo "VHJ1ZSkKICAgICAgICAgICAgcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCh1cmwsIGhlYWRlcnM9eydVc2VyLUFnZW50JzogJ2tlcm5lbC1zeW5jJ30pCiAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbihyZXEs" >> sync.py.b64
+          echo "IHRpbWVvdXQ9MzAwKSBhcyByOgogICAgICAgICAgICAgICAgZGF0YSA9IHIucmVhZCgpCiAgICAgICAgICAgIHdpdGggdGFyZmlsZS5vcGVuKGZpbGVvYmo9aW8uQnl0ZXNJTyhkYXRhKSwgbW9kZT0ncjpneicpIGFzIHRmOgogICAgICAg" >> sync.py.b64
+          echo "ICAgICAgICAgbWVtYmVycyA9IHRmLmdldG1lbWJlcnMoKQogICAgICAgICAgICAgICAgcHJlZml4ID0gbWVtYmVyc1swXS5uYW1lLnNwbGl0KCcvJylbMF0gaWYgbWVtYmVycyBlbHNlICcnCiAgICAgICAgICAgICAgICBmb3IgbSBpbiBt" >> sync.py.b64
+          echo "ZW1iZXJzOgogICAgICAgICAgICAgICAgICAgIGlmIHByZWZpeCBhbmQgbS5uYW1lLnN0YXJ0c3dpdGgocHJlZml4KToKICAgICAgICAgICAgICAgICAgICAgICAgbS5uYW1lID0gbS5uYW1lW2xlbihwcmVmaXgpOl0ubHN0cmlwKCcvJykK" >> sync.py.b64
+          echo "ICAgICAgICAgICAgICAgICAgICBpZiBub3QgbS5uYW1lOiBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgICAgICAgICAgdGYuZXh0cmFjdChtLCBkZXN0KQogICAgICAgICAgICAgICAgICAgIGV4" >> sync.py.b64
+          echo "Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICAgICAgICAgIHBhc3MKICAgICAgICAgICAgcmV0dXJuIChuYW1lLCBUcnVlLCBmJ3tsZW4oZGF0YSkvLzEwMjQvLzEwMjR9TUInKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMg" >> sync.py.b64
+          echo "ZToKICAgICAgICAgICAgaWYgYXR0ZW1wdCA9PSAyOgogICAgICAgICAgICAgICAgcmV0dXJuIChuYW1lLCBGYWxzZSwgc3RyKGUpWzoxMDBdKQogICAgICAgICAgICB0aW1lLnNsZWVwKDMpCgp0MCA9IHRpbWUudGltZSgpCndpdGggVGhy" >> sync.py.b64
+          echo "ZWFkUG9vbEV4ZWN1dG9yKG1heF93b3JrZXJzPTgpIGFzIGV4OgogICAgcmVzdWx0cyA9IGxpc3QoZXgubWFwKHN5bmNfb25lLCB0YXNrcykpCgpvayA9IHN1bSgxIGZvciBfLHMsXyBpbiByZXN1bHRzIGlmIHMpCnByaW50KGYn5a6M5oiQ" >> sync.py.b64
+          echo "IHtva30ve2xlbih0YXNrcyl977yM6ICX5pe2IHsodGltZS50aW1lKCktdDApLzYwOi4xZn0g5YiG6ZKfJykKZm9yIG4scyxtc2cgaW4gcmVzdWx0czoKICAgIGlmIG5vdCBzOiBwcmludChmJyAgW0ZBSUxdIHtufToge21zZ30nKQoKZm9y" >> sync.py.b64
+          echo "IHBhdGgsIHRhZywgc3JjLCBkc3QgaW4gbGlua3M6CiAgICBpZiBub3Qgc3JjIG9yIG5vdCBkc3Q6IGNvbnRpbnVlCiAgICBzID0gb3MucGF0aC5qb2luKHRvcCwgcGF0aCwgc3JjKQogICAgZCA9IG9zLnBhdGguam9pbih0b3AsIGRzdCkK" >> sync.py.b64
+          echo "ICAgIHRyeToKICAgICAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmRpcm5hbWUoZCksIGV4aXN0X29rPVRydWUpCiAgICAgICAgaWYgdGFnID09ICdsaW5rZmlsZSc6CiAgICAgICAgICAgIGlmIG9zLnBhdGgubGV4aXN0cyhkKTogb3MucmVt" >> sync.py.b64
+          echo "b3ZlKGQpCiAgICAgICAgICAgIG9zLnN5bWxpbmsob3MucGF0aC5yZWxwYXRoKHMsIG9zLnBhdGguZGlybmFtZShkKSksIGQpCiAgICAgICAgICAgIHByaW50KGYnICBbTGlua10ge2RzdH0gLT4ge3NyY30nKQogICAgICAgIGVsc2U6CiAg" >> sync.py.b64
+          echo "ICAgICAgICAgIHNodXRpbC5jb3B5MihzLCBkKQogICAgICAgICAgICBwcmludChmJyAgW0NvcHldIHtkc3R9JykKICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICBwcmludChmJyAgW1dBUk5dIHtkc3R9OiB7ZX0nKQoKc3lz" >> sync.py.b64
+          echo "LmV4aXQoMCBpZiBvayA9PSBsZW4odGFza3MpIGVsc2UgMSkK" >> sync.py.b64
+          base64 -d sync.py.b64 > sync.py && rm -f sync.py.b64
+          python3 sync.py
+
+      - name: 检查布局
+        run: |
+          cd $HOME/kbuild
+          echo "===== 顶层 ====="
+          ls -la
+          echo "===== kernel_platform ====="
+          ls kernel_platform/
+          echo "===== 找 kernel_device_modules ====="
+          find . -maxdepth 4 -name "kernel_device_modules*" -type d 2>/dev/null
+          echo "===== 找 Makefile.ext ====="
+          find . -maxdepth 5 -name "Makefile.ext" 2>/dev/null
+          echo "===== 找 vendor/mediatek ====="
+          find . -maxdepth 3 -type d -name "mediatek" 2>/dev/null | head -5
+          echo "===== kernel_device_modules 内部 ====="
+          ls kernel/kernel_device_modules-6.6/ 2>/dev/null | head -20
