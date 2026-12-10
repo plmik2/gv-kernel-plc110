@@ -1,0 +1,55 @@
+name: Build cctv18 original script (no gv)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+
+    steps:
+      - name: 清理磁盘
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/share/boost
+          df -h /
+
+      - name: 下载 cctv18 原版脚本
+        run: |
+          mkdir -p $HOME/ci && cd $HOME/ci
+          wget -q https://raw.githubusercontent.com/cctv18/oppo_oplus_realme_sm8750/main/local/builder_6.6.89_mtk.sh
+          chmod +x builder_6.6.89_mtk.sh
+          wc -l builder_6.6.89_mtk.sh
+
+      - name: 跑原版脚本（全默认，不加载额外功能）
+        run: |
+          cd $HOME/ci
+          # 12 个交互输入：后缀(默认) susfs(n) kpm(n) ksu(l=lkm) lz4(n) lz4kd(n)
+          #              betternet(n) bbr(n) droidspaces(n) adios(n) rekernel(n) bbg(n)
+          printf '\nn\nn\nl\nn\nn\nn\nn\nn\nn\nn\nn\n' | bash builder_6.6.89_mtk.sh 2>&1 | tail -80
+
+      - name: 查看产物
+        run: |
+          cd $HOME/ci
+          echo "=== 目录 ==="
+          ls -la | head -20
+          echo "=== 找 Image ==="
+          find . -name "Image" -o -name "*.zip" 2>/dev/null | head -10
+          for f in $(find . -name "Image" 2>/dev/null); do
+            ls -lh "$f"
+            strings "$f" | grep -E "^6\.6\." | head -2
+          done
+
+      - name: 上传产物
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cctv-original
+          path: |
+            /home/runner/ci/*.zip
+            /home/runner/ci/AnyKernel3/*.zip
+            /home/runner/ci/out/arch/arm64/boot/Image
+          if-no-files-found: warn
