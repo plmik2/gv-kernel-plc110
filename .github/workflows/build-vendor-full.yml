@@ -38,9 +38,15 @@ jobs:
 
       - name: 下载设备真实配置
         run: |
-          curl -fsSL "https://raw.githubusercontent.com/plmik2/gv-kernel-plc110/main/device_config.gz" -o /tmp/dc.gz
+          set -e
+          curl -fsSL -H "Accept: application/vnd.github.raw" \
+            "https://api.github.com/repos/plmik2/gv-kernel-plc110/contents/device_config.gz" -o /tmp/dc.gz
+          ls -l /tmp/dc.gz
           gunzip -f /tmp/dc.gz
-          wc -l /tmp/dc || true
+          ls -l /tmp/dc
+          mv /tmp/dc /tmp/device_config
+          wc -l /tmp/device_config
+          grep -cE "^CONFIG_.*=y$" /tmp/device_config
 
       - name: 注入 gv.c
         run: |
