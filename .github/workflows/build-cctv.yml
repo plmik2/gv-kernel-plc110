@@ -191,14 +191,16 @@ jobs:
           echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
           echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
           echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
-          echo "U0lPTiAiLWFuZHJvaWQxNS04LWd2IgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxpZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQ" >> build_cctv.sh.b64
-          echo "RiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRG" >> build_cctv.sh.b64
-          echo "CnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3JlcCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJ" >> build_cctv.sh.b64
-          echo "TkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEgbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1P" >> build_cctv.sh.b64
-          echo "MiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJl" >> build_cctv.sh.b64
-          echo "cnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jvb3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2Fy" >> build_cctv.sh.b64
-          echo "Y2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3MgIiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1" >> build_cctv.sh.b64
-          echo "ZQo=" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
           base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
           rm -f build_cctv.sh.b64
           echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
@@ -209,14 +211,16 @@ jobs:
           echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
           echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
           echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
-          echo "U0lPTiAiLWFuZHJvaWQxNS04LWd2IgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxpZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQ" >> build_cctv.sh.b64
-          echo "RiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRG" >> build_cctv.sh.b64
-          echo "CnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3JlcCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJ" >> build_cctv.sh.b64
-          echo "TkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEgbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1P" >> build_cctv.sh.b64
-          echo "MiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJl" >> build_cctv.sh.b64
-          echo "cnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jvb3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2Fy" >> build_cctv.sh.b64
-          echo "Y2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3MgIiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1" >> build_cctv.sh.b64
-          echo "ZQo=" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
           base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
           rm -f build_cctv.sh.b64
           echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
@@ -227,14 +231,16 @@ jobs:
           echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
           echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
           echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
-          echo "U0lPTiAiLWFuZHJvaWQxNS04LWd2IgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxpZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQ" >> build_cctv.sh.b64
-          echo "RiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRG" >> build_cctv.sh.b64
-          echo "CnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3JlcCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJ" >> build_cctv.sh.b64
-          echo "TkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEgbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1P" >> build_cctv.sh.b64
-          echo "MiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJl" >> build_cctv.sh.b64
-          echo "cnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jvb3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2Fy" >> build_cctv.sh.b64
-          echo "Y2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3MgIiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1" >> build_cctv.sh.b64
-          echo "ZQo=" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
           base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
           rm -f build_cctv.sh.b64
           echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
@@ -245,14 +251,96 @@ jobs:
           echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
           echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
           echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
-          echo "U0lPTiAiLWFuZHJvaWQxNS04LWd2IgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxpZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQ" >> build_cctv.sh.b64
-          echo "RiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRG" >> build_cctv.sh.b64
-          echo "CnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3JlcCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJ" >> build_cctv.sh.b64
-          echo "TkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEgbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1P" >> build_cctv.sh.b64
-          echo "MiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJl" >> build_cctv.sh.b64
-          echo "cnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jvb3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2Fy" >> build_cctv.sh.b64
-          echo "Y2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3MgIiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1" >> build_cctv.sh.b64
-          echo "ZQo=" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
+          base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
+          rm -f build_cctv.sh.b64
+          echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
+          echo "6Ziy5q2iIHNldCAtZSDpgIDlh7oKQ0xBTkdfRElSPSQoZmluZCAuLi9wcmVidWlsdHMvY2xhbmcvaG9zdC9saW51eC14ODYgLW1heGRlcHRoIDEgLXR5cGUgZCAtbmFtZSAnY2xhbmctcionIDI+L2Rldi9udWxsIHwgc29ydCB8IGhlYWQg" >> build_cctv.sh.b64
+          echo "LTEgfHwgdHJ1ZSkKaWYgWyAteiAiJENMQU5HX0RJUiIgXTsgdGhlbgogICMg5rKh5pyJ6aKE57yW6K+RIGNsYW5n77yM55So57O757ufIGNsYW5nLTE477yIY2N0djE4IOWwseaYr+i/meS5iOW5sueahO+8iQogIGV4cG9ydCBMTFZNPS0x" >> build_cctv.sh.b64
+          echo "OAogIGVjaG8gIueUqOezu+e7nyBjbGFuZy0xOCIKICBjbGFuZy0xOCAtLXZlcnNpb24gfCBoZWFkIC0xCmVsc2UKICBleHBvcnQgUEFUSD0iJFBXRC8kQ0xBTkdfRElSL2JpbjokUEFUSCIKICBleHBvcnQgTExWTT0xCiAgZWNobyAi55So" >> build_cctv.sh.b64
+          echo "ICRDTEFOR19ESVIiCiAgY2xhbmcgLS12ZXJzaW9uIHwgaGVhZCAtMQpmaQoKZXhwb3J0IEFSQ0g9YXJtNjQKZXhwb3J0IENST1NTX0NPTVBJTEU9YWFyY2g2NC1saW51eC1nbnUtCmV4cG9ydCBDQz1jbGFuZyBMRD1sZC5sbGQgSE9TVEND" >> build_cctv.sh.b64
+          echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
+          echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
+          echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
+          base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
+          rm -f build_cctv.sh.b64
+          echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
+          echo "6Ziy5q2iIHNldCAtZSDpgIDlh7oKQ0xBTkdfRElSPSQoZmluZCAuLi9wcmVidWlsdHMvY2xhbmcvaG9zdC9saW51eC14ODYgLW1heGRlcHRoIDEgLXR5cGUgZCAtbmFtZSAnY2xhbmctcionIDI+L2Rldi9udWxsIHwgc29ydCB8IGhlYWQg" >> build_cctv.sh.b64
+          echo "LTEgfHwgdHJ1ZSkKaWYgWyAteiAiJENMQU5HX0RJUiIgXTsgdGhlbgogICMg5rKh5pyJ6aKE57yW6K+RIGNsYW5n77yM55So57O757ufIGNsYW5nLTE477yIY2N0djE4IOWwseaYr+i/meS5iOW5sueahO+8iQogIGV4cG9ydCBMTFZNPS0x" >> build_cctv.sh.b64
+          echo "OAogIGVjaG8gIueUqOezu+e7nyBjbGFuZy0xOCIKICBjbGFuZy0xOCAtLXZlcnNpb24gfCBoZWFkIC0xCmVsc2UKICBleHBvcnQgUEFUSD0iJFBXRC8kQ0xBTkdfRElSL2JpbjokUEFUSCIKICBleHBvcnQgTExWTT0xCiAgZWNobyAi55So" >> build_cctv.sh.b64
+          echo "ICRDTEFOR19ESVIiCiAgY2xhbmcgLS12ZXJzaW9uIHwgaGVhZCAtMQpmaQoKZXhwb3J0IEFSQ0g9YXJtNjQKZXhwb3J0IENST1NTX0NPTVBJTEU9YWFyY2g2NC1saW51eC1nbnUtCmV4cG9ydCBDQz1jbGFuZyBMRD1sZC5sbGQgSE9TVEND" >> build_cctv.sh.b64
+          echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
+          echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
+          echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
+          base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
+          rm -f build_cctv.sh.b64
+          echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
+          echo "6Ziy5q2iIHNldCAtZSDpgIDlh7oKQ0xBTkdfRElSPSQoZmluZCAuLi9wcmVidWlsdHMvY2xhbmcvaG9zdC9saW51eC14ODYgLW1heGRlcHRoIDEgLXR5cGUgZCAtbmFtZSAnY2xhbmctcionIDI+L2Rldi9udWxsIHwgc29ydCB8IGhlYWQg" >> build_cctv.sh.b64
+          echo "LTEgfHwgdHJ1ZSkKaWYgWyAteiAiJENMQU5HX0RJUiIgXTsgdGhlbgogICMg5rKh5pyJ6aKE57yW6K+RIGNsYW5n77yM55So57O757ufIGNsYW5nLTE477yIY2N0djE4IOWwseaYr+i/meS5iOW5sueahO+8iQogIGV4cG9ydCBMTFZNPS0x" >> build_cctv.sh.b64
+          echo "OAogIGVjaG8gIueUqOezu+e7nyBjbGFuZy0xOCIKICBjbGFuZy0xOCAtLXZlcnNpb24gfCBoZWFkIC0xCmVsc2UKICBleHBvcnQgUEFUSD0iJFBXRC8kQ0xBTkdfRElSL2JpbjokUEFUSCIKICBleHBvcnQgTExWTT0xCiAgZWNobyAi55So" >> build_cctv.sh.b64
+          echo "ICRDTEFOR19ESVIiCiAgY2xhbmcgLS12ZXJzaW9uIHwgaGVhZCAtMQpmaQoKZXhwb3J0IEFSQ0g9YXJtNjQKZXhwb3J0IENST1NTX0NPTVBJTEU9YWFyY2g2NC1saW51eC1nbnUtCmV4cG9ydCBDQz1jbGFuZyBMRD1sZC5sbGQgSE9TVEND" >> build_cctv.sh.b64
+          echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
+          echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
+          echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
+          base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
+          rm -f build_cctv.sh.b64
+          echo "IyEvYmluL2Jhc2gKc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiRIT01FL2tidWlsZC9jb21tb24iCgojIGNjdHYxOCDnmoTku5PlupPmsqHmnIkgcHJlYnVpbHRzIOebruW9le+8jGZpbmQg5Lya6L+U5Zue6Z2e6Zu277yM5YqgIHx8IHRydWUg" >> build_cctv.sh.b64
+          echo "6Ziy5q2iIHNldCAtZSDpgIDlh7oKQ0xBTkdfRElSPSQoZmluZCAuLi9wcmVidWlsdHMvY2xhbmcvaG9zdC9saW51eC14ODYgLW1heGRlcHRoIDEgLXR5cGUgZCAtbmFtZSAnY2xhbmctcionIDI+L2Rldi9udWxsIHwgc29ydCB8IGhlYWQg" >> build_cctv.sh.b64
+          echo "LTEgfHwgdHJ1ZSkKaWYgWyAteiAiJENMQU5HX0RJUiIgXTsgdGhlbgogICMg5rKh5pyJ6aKE57yW6K+RIGNsYW5n77yM55So57O757ufIGNsYW5nLTE477yIY2N0djE4IOWwseaYr+i/meS5iOW5sueahO+8iQogIGV4cG9ydCBMTFZNPS0x" >> build_cctv.sh.b64
+          echo "OAogIGVjaG8gIueUqOezu+e7nyBjbGFuZy0xOCIKICBjbGFuZy0xOCAtLXZlcnNpb24gfCBoZWFkIC0xCmVsc2UKICBleHBvcnQgUEFUSD0iJFBXRC8kQ0xBTkdfRElSL2JpbjokUEFUSCIKICBleHBvcnQgTExWTT0xCiAgZWNobyAi55So" >> build_cctv.sh.b64
+          echo "ICRDTEFOR19ESVIiCiAgY2xhbmcgLS12ZXJzaW9uIHwgaGVhZCAtMQpmaQoKZXhwb3J0IEFSQ0g9YXJtNjQKZXhwb3J0IENST1NTX0NPTVBJTEU9YWFyY2g2NC1saW51eC1nbnUtCmV4cG9ydCBDQz1jbGFuZyBMRD1sZC5sbGQgSE9TVEND" >> build_cctv.sh.b64
+          echo "PWNsYW5nIEhPU1RMRD1sZC5sbGQKZXhwb3J0IEtCVUlMRF9CVUlMRF9VU0VSPWtsZWFmIEtCVUlMRF9CVUlMRF9IT1NUPWJ1aWxkLWhvc3QgS0JVSUxEX0JVSUxEX1ZFUlNJT049MQoKOiA+IC5zY212ZXJzaW9uCk9VVD1vdXQ7IG1rZGly" >> build_cctv.sh.b64
+          echo "IC1wICIkT1VUIgoKZWNobyAiPT09IGdraV9kZWZjb25maWfvvIjlkowgY2N0djE4IOS4gOiHtO+8iT09PSIKbWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gZ2tpX2RlZmNvbmZpZyAyPiYxIHwgdGFpbCAtMwoKZWNobyAiPT09IOi/veWK" >> build_cctv.sh.b64
+          echo "oOW/heimgemFjee9riA9PT0iCkRFRj0iJE9VVC8uY29uZmlnIgpzY3JpcHRzL2NvbmZpZyAtLWZpbGUgIiRERUYiIC1kIExPQ0FMVkVSU0lPTl9BVVRPCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLS1zZXQtc3RyIExPQ0FMVkVS" >> build_cctv.sh.b64
+          echo "U0lPTiAiLWFuZHJvaWQxNS04LWcyOWQ4NmM1ZmM5ZGQtYWJvZ2tpNDI4ODg5ODc1LTRrIgojIOWFs+aOiSBCVEbvvJpVYnVudHUg6Ieq5bimIHBhaG9sZSDlpKrogIHvvIznlJ/miJAgQlRGIOS8muWksei0pe+8iHBhaG9sZTogSW52YWxp" >> build_cctv.sh.b64
+          echo "ZCBhcmd1bWVudO+8iQojIEJURiDlj6rmmK8gZUJQRiDnmoTosIPor5Xkv6Hmga/vvIzlkK/liqjkuI3pnIDopoHvvJtndi5jIOeUqOeahOaYr+e8luivkeacnyBvZmZzZXRvZu+8jOS5n+S4jeS+nei1luWugwpzY3JpcHRzL2NvbmZpZyAt" >> build_cctv.sh.b64
+          echo "LWZpbGUgIiRERUYiIC1kIERFQlVHX0lORk9fQlRGCnNjcmlwdHMvY29uZmlnIC0tZmlsZSAiJERFRiIgLWQgREVCVUdfSU5GT19CVEZfTU9EVUxFUwojIOWOu+aOieeJiOacrOS4suacq+WwvueahCAiKyLvvJpzZXRsb2NhbHZlcnNpb24g" >> build_cctv.sh.b64
+          echo "5qOA5rWL5Yiw5bel5L2c5Yy66ISP5bCx5Yqg77yMCiMg55u05o6l5oqK5a6D5pS55oiQ56m65Liy77yIY2N0djE4IC8gV2lsZEtlcm5lbHMg6YO955So6L+Z5oub77yJCnNlZCAtaSAncy9zY21fdmVyc2lvbj0iJChzY21fdmVyc2lvbiAt" >> build_cctv.sh.b64
+          echo "LXNob3J0KSIvc2NtX3ZlcnNpb249IiIvJyBzY3JpcHRzL3NldGxvY2FsdmVyc2lvbgpncmVwIC1uICdzY21fdmVyc2lvbj0nIHNjcmlwdHMvc2V0bG9jYWx2ZXJzaW9uIHwgaGVhZCAtMwplY2hvICI9PT0g5YWz6ZSu6aG5ID09PSIKZ3Jl" >> build_cctv.sh.b64
+          echo "cCAtRSAiXkNPTkZJR18oRjJGU19GU3xFWFQ0X0ZTfE1NQ19CTE9DS3xBTkRST0lEX0JJTkRFUl9JUEN8Q0ZJX0NMQU5HKT18XkNPTkZJR19MT0NBTFZFUlNJT04iICIkREVGIgoKZWNobyAiPT09IOe8luivkSBJbWFnZSA9PT0iCmlmICEg" >> build_cctv.sh.b64
+          echo "bWFrZSBPPSIkT1VUIiBMTFZNPSR7TExWTX0gLWoiJChucHJvYykiIEtDRkxBR1M9Ii1PMiAtV25vLWVycm9yIiBLQUxMU1lNU19FWFRSQV9QQVNTPTEgSW1hZ2UgPiAvdG1wL2J1aWxkLmxvZyAyPiYxOyB0aGVuCiAgZWNobyAiISEhIOe8" >> build_cctv.sh.b64
+          echo "luivkeWksei0pSIKICB0YWlsIC02MCAvdG1wL2J1aWxkLmxvZwogIGdyZXAgLW5FICJlcnJvcjp8RXJyb3IgWzAtOV0iIC90bXAvYnVpbGQubG9nIHwgaGVhZCAtMzAKICBleGl0IDEKZmkKCmxzIC1saCAiJE9VVC9hcmNoL2FybTY0L2Jv" >> build_cctv.sh.b64
+          echo "b3QvSW1hZ2UiCmVjaG8gIj09PSDniYjmnKzkuLIgPT09IgpzdHJpbmdzICIkT1VUL2FyY2gvYXJtNjQvYm9vdC9JbWFnZSIgfCBncmVwIC1FICdeNlwuNlwuJyB8IGhlYWQgLTIKZWNobyAiPT09IGd2IOeXlei/uSA9PT0iCnN0cmluZ3Mg" >> build_cctv.sh.b64
+          echo "IiRPVVQvYXJjaC9hcm02NC9ib290L0ltYWdlIiB8IGdyZXAgLWMgJ2d2OicgfHwgdHJ1ZQo=" >> build_cctv.sh.b64
           base64 -d build_cctv.sh.b64 > build_cctv.sh && rm -f build_cctv.sh.b64
           bash build_cctv.sh
 
