@@ -1,0 +1,39 @@
+name: Vendor tree layout probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+
+    steps:
+      - name: 清理
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc
+
+      - name: 只拉需要的两个仓库
+        run: |
+          mkdir -p $HOME/kbuild && cd $HOME/kbuild
+          BR=oneplus/mt6991_b_16.0.0_oneplus_ace5_ultra
+          echo "=== 拉 GKI ==="
+          git clone --depth=1 -b $BR https://github.com/OnePlusOSS/android_kernel_oneplus_mt6991 kernel_platform/common 2>&1 | tail -2
+          echo "=== 拉厂商树 ==="
+          git clone --depth=1 -b $BR https://github.com/OnePlusOSS/android_kernel_modules_and_devicetree_oneplus_mt6991 vendor_src 2>&1 | tail -2
+          du -sh kernel_platform/common vendor_src 2>/dev/null
+
+      - name: 打印布局
+        run: |
+          cd $HOME/kbuild
+          echo "===== 顶层 ====="
+          ls -la
+          echo "===== vendor_src ====="
+          ls vendor_src/
+          echo "===== kernel_device_modules ====="
+          ls vendor_src/kernel/kernel_device_modules-6.6/ 2>/dev/null | head -25
+          echo "===== vendor/mediatek/kernel_modules ====="
+          ls vendor_src/vendor/mediatek/kernel_modules/ 2>/dev/null | head -20
+          echo "===== 关键文件 ====="
+          find vendor_src -maxdepth 4 -name "Makefile.ext" -o -maxdepth 4 -name "build.config.mtk*" 2>/dev/null | head -10
+          echo "===== mt6991 平台目录 ====="
+          ls vendor_src/kernel/kernel_device_modules-6.6/mt6991/ 2>/dev/null | head -15
