@@ -1,53 +1,54 @@
-# gv-kernel-plc110
+# 方案三：GKI + 厂商树叠加覆盖
 
-一加 Ace 5 至尊版（PLC110 / MT6991 / 天玑 9400+）的内核 gv 采集器，以及为它摸索过的所有构建方案。
+## 思路
 
-## 先说结论
+复刻官方 Kleaf 的做法——把 `kernel_device_modules-6.6`（完整厂商内核树）叠加覆盖到 GKI 树上，让厂商驱动编进 Image。
 
-| 方案 | 分支 | 状态 |
+```bash
+# 叠加
+cd kernel_device_modules-6.6 && tar cf - . | (cd common && tar xf -)
+# 关键：恢复被覆盖的 GKI Makefile（厂商那份没有 Image 目标）
+cp /tmp/gki-Makefile.bak Makefile
+# 开内置开关（Kleaf 注入的，make 下没有定义，直接改 Makefile.ext 的条件）
+sed -i 's/^ifeq (\$(CONFIG_DEVICE_MODULES_ALLOW_BUILTIN),y)/ifneq (,)/' Makefile.ext
+# 修正 obj-y 路径（叠加后驱动已在本地 drivers/）
+sed -i 's|\.\./\$(DEVICE_MODULES_REL_DIR)/||g' Makefile.ext
+# 挂进主 Makefile / Kconfig
+echo 'include Makefile.ext' >> Makefile
+echo 'source "Kconfig.ext"' >> Kconfig
+```
+
+## 用到的工作流
+
+| 文件 | 用途 |
+|---|---|
+| `build-vendor-full.yml` | 主力（叠加 + 全套 Kconfig 修复） |
+| `build-vendor.yml` | 早期目录探测 |
+
+## 结果
+
+**未编成。** Kconfig 解析阶段一直失败。
+
+## 踩过的坑（都是真问题，逐个修过）
+
+| 坑 | 现象 | 解法 |
 |---|---|---|
-| **kazaf-CI 产线** | 见 `kazaf080726/oppo_oplus_realme_sm8750` 的 fork | **最有希望**（作者实测能开机） |
-| cctv18 分支 | `cctv18-branch` | 编出 30 MB，未实机验证 |
-| 厂商树叠加 | `vendor-merge` | Kconfig 缺失目录过多，未编成 |
-| 官方全量 manifest | `official-manifest` | 编出 30 MB，刷机失败 |
+| `$(srctree)` 为空 | 路径变成 `/../kernel_device_modules` | 改 `$(CURDIR)` |
+| `$(CURDIR)` 指向 `out/` | 少一层 | 用 `$(CURDIR)/../../` |
+| `obj-y` 不支持 `../` | 静默跳过 | 叠加后改成本地 `drivers/xxx/` |
+| tar 覆盖 Makefile | 找不到 `Image` 目标 | 覆盖后恢复 GKI 版本 |
+| `$(KCONFIG_EXT_PREFIX)` 空变量 | `source` 路径全错 | 全局清空 |
+| Kconfig 引用缺失目录 | `can't open file` | 建占位 / 注释 / 从别的机型借 |
+| `errors='replace'` 读写 | 文件编码被破坏，满屏乱码 | 改二进制安全处理 |
+| 兜底注释不落盘 | 注释了但没写回 | `changed` 标志（原来比 `len` 永远相等） |
 
-**设备事实：**
-```
-PLC110 / MT6991 / Android 16 (ColorOS 16.0.10.500)
-内核 6.6.118-android15-8-ge58033dc8ea6-abogki498046332-4k
-4KB 页 / A/B 槽（活动槽 _b）/ CFI_CLANG=y / MODVERSIONS=y
-```
+## 从别处借到的
 
-**为什么开源树编出来的内核开不了机：**
 ```
-原厂 kernel（解包）:  36.8 MB，2036 个内置驱动
-开源树编出来:         30.5 MB，只有 619 个
-缺 1419 项，其中含 OPPO/MTK 私有目录（drivers/soc/oplus 等）
+drivers/soc/oplus  ← OnePlusOSS/android_kernel_oneplus_mt6893 (24 文件)
+                   ← LineageOS/android_kernel_oneplus_sm8150 (46 文件)
 ```
 
-实测：刷 30.6 MB 版本 → 过第一屏后循环重启，mrdump / pstore 全空（内核没跑到写日志的阶段）。
+## 根本限制
 
-## 分支说明
-
-- **`main`** — 总览与结论（本文件）
-- **`official-manifest`** — 用官方 kernel_manifest 全量同步（34 仓库）后 `make Image`
-- **`cctv18-branch`** — 用 cctv18 的 `oneplus/mt6991_v_15.0.2_ace5_ultra_6.6.89` 分支，版本串对齐
-- **`vendor-merge`** — GKI 树 + `kernel_device_modules-6.6` 叠加覆盖（官方 Kleaf 思路的 make 复刻）
-- **`kazaf-ci`** — 说明如何用 kazaf080726 的现成 CI 产线注入 gv.c
-
-## 关键产物
-
-- `v14_gv.c` — gv 采集器源码 v1.4（netlink + kprobe + 触摸注入）
-- `gvd_v2.cpp` — 用户态调度器（收包 / 统计 / 面板桥接）
-- `analysis/device_config` — 从设备 `/proc/config.gz` 提取的真实内核配置（7753 行）
-- `analysis/vendor_builtin_modules.txt` — 原厂 152 个内置模块清单
-
-## 已知不可行的路
-
-1. **`.ko` 模块加载** — MT6991 上 insmod 自定义模块即 panic（4 次实测，含最小空模块）
-2. **KPM** — ReSukiSU v4.1.0 的 ksud 没有 kpm 子命令
-3. **Bazel/Kleaf** — 官方 manifest 不含 Kleaf 主体，无法还原官方构建
-
-## 联系方式
-
-产物与日志在同名 GitHub Actions 的 Release 里。
+开源树里 Kconfig 引用的缺失目标 **1129+ 个**，逐个补不现实。**而且补了也缺代码本身，Image 长不到 36.8 MB。**
